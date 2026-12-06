@@ -1,11 +1,11 @@
 {
-  "generated_for_week": "2026-11-30",
+  "generated_for_week": "2026-12-07",
   "source": "simulated",
   "notice": "Simulated flyer data. No retailer content is fetched, scraped or redistributed. Production sources this from a licensed aggregator API — see PLANNING.md §10.1.",
   "week": {
-    "valid_from": "2026-11-30",
-    "valid_until": "2026-12-05",
-    "key": "2026-11-30"
+    "valid_from": "2026-12-07",
+    "valid_until": "2026-12-12",
+    "key": "2026-12-07"
   },
   "keywords": [
     "Pokémon",
@@ -19,53 +19,62 @@
   ],
   "flyers": [
     {
-      "id": "flyer_2026-11-30_mller",
+      "id": "flyer_2026-12-07_mller",
       "chain": "Müller",
       "title": "Müller Wochenangebote",
       "region_code": "DE",
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-05",
+      "valid_from": "2026-12-07",
+      "valid_until": "2026-12-12",
       "page_count": 24,
       "viewer_url": null,
-      "cover_seed": "2026-11-30:Müller:0",
-      "source": "simulated",
-      "matches": []
-    },
-    {
-      "id": "flyer_2026-11-30_rossmann",
-      "chain": "Rossmann",
-      "title": "Rossmann Prospekt",
-      "region_code": "DE",
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-05",
-      "page_count": 20,
-      "viewer_url": null,
-      "cover_seed": "2026-11-30:Rossmann:1",
-      "source": "simulated",
-      "matches": []
-    },
-    {
-      "id": "flyer_2026-11-30_dm",
-      "chain": "dm",
-      "title": "dm Aktuelle Angebote",
-      "region_code": "DE",
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-05",
-      "page_count": 16,
-      "viewer_url": null,
-      "cover_seed": "2026-11-30:dm:2",
+      "cover_seed": "2026-12-07:Müller:0",
       "source": "simulated",
       "matches": [
         {
-          "page": 9,
+          "page": 19,
           "term": "Elite Trainer Box",
-          "offer_title": "Pokémon Tin-Box sortiert",
-          "price": "15,95 €",
+          "offer_title": "Pokémon Booster Display",
+          "price": "24,95 €",
           "method": "offer_api"
-        },
+        }
+      ]
+    },
+    {
+      "id": "flyer_2026-12-07_rossmann",
+      "chain": "Rossmann",
+      "title": "Rossmann Prospekt",
+      "region_code": "DE",
+      "valid_from": "2026-12-07",
+      "valid_until": "2026-12-12",
+      "page_count": 20,
+      "viewer_url": null,
+      "cover_seed": "2026-12-07:Rossmann:1",
+      "source": "simulated",
+      "matches": [
         {
-          "page": 11,
+          "page": 18,
           "term": "Sammelkarten",
+          "offer_title": "Pokémon Booster Display",
+          "price": "38,95 €",
+          "method": "offer_api"
+        }
+      ]
+    },
+    {
+      "id": "flyer_2026-12-07_dm",
+      "chain": "dm",
+      "title": "dm Aktuelle Angebote",
+      "region_code": "DE",
+      "valid_from": "2026-12-07",
+      "valid_until": "2026-12-12",
+      "page_count": 16,
+      "viewer_url": null,
+      "cover_seed": "2026-12-07:dm:2",
+      "source": "simulated",
+      "matches": [
+        {
+          "page": 14,
+          "term": "Elite Trainer Box",
           "offer_title": "Pokémon Sammelalbum mit Promokarte",
           "price": "25,95 €",
           "method": "offer_api"
@@ -73,188 +82,174 @@
       ]
     },
     {
-      "id": "flyer_2026-11-30_edeka",
+      "id": "flyer_2026-12-07_edeka",
       "chain": "EDEKA",
       "title": "EDEKA Angebote der Woche",
       "region_code": "DE",
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-05",
+      "valid_from": "2026-12-07",
+      "valid_until": "2026-12-12",
       "page_count": 28,
       "viewer_url": null,
-      "cover_seed": "2026-11-30:EDEKA:3",
+      "cover_seed": "2026-12-07:EDEKA:3",
       "source": "simulated",
       "matches": [
         {
-          "page": 24,
-          "term": "Sammelkarten",
-          "offer_title": "Trading Cards Mini-Tin",
-          "price": "37,95 €",
+          "page": 21,
+          "term": "Pokémon",
+          "offer_title": "Pokémon Tin-Box sortiert",
+          "price": "8,99 €",
           "method": "offer_api"
         }
       ]
     },
     {
-      "id": "flyer_2026-11-30_rewe",
+      "id": "flyer_2026-12-07_rewe",
       "chain": "REWE",
       "title": "REWE Handzettel",
       "region_code": "DE",
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-05",
+      "valid_from": "2026-12-07",
+      "valid_until": "2026-12-12",
       "page_count": 26,
       "viewer_url": null,
-      "cover_seed": "2026-11-30:REWE:4",
+      "cover_seed": "2026-12-07:REWE:4",
       "source": "simulated",
-      "matches": [
-        {
-          "page": 18,
-          "term": "Sammelkarten",
-          "offer_title": "Pokémon Sammelkarten 3er-Blister",
-          "price": "40,49 €",
-          "method": "offer_api"
-        }
-      ]
+      "matches": []
     },
     {
-      "id": "flyer_2026-11-30_kaufland",
+      "id": "flyer_2026-12-07_kaufland",
       "chain": "Kaufland",
       "title": "Kaufland Wochenprospekt",
       "region_code": "DE",
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-05",
+      "valid_from": "2026-12-07",
+      "valid_until": "2026-12-12",
       "page_count": 32,
       "viewer_url": null,
-      "cover_seed": "2026-11-30:Kaufland:5",
-      "source": "simulated",
-      "matches": []
-    },
-    {
-      "id": "flyer_2026-11-30_mediamarkt",
-      "chain": "MediaMarkt",
-      "title": "MediaMarkt Angebote",
-      "region_code": "DE",
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-05",
-      "page_count": 18,
-      "viewer_url": null,
-      "cover_seed": "2026-11-30:MediaMarkt:6",
-      "source": "simulated",
-      "matches": []
-    },
-    {
-      "id": "flyer_2026-11-30_thalia",
-      "chain": "Thalia",
-      "title": "Thalia Aktionen",
-      "region_code": "DE",
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-05",
-      "page_count": 12,
-      "viewer_url": null,
-      "cover_seed": "2026-11-30:Thalia:7",
+      "cover_seed": "2026-12-07:Kaufland:5",
       "source": "simulated",
       "matches": [
         {
-          "page": 6,
-          "term": "Sammelkarten",
-          "offer_title": "Pokémon Elite Trainer Box",
-          "price": "35,49 €",
+          "page": 23,
+          "term": "TCG",
+          "offer_title": "Pokémon Sammelkarten 3er-Blister",
+          "price": "4,49 €",
           "method": "offer_api"
         }
       ]
     },
     {
-      "id": "flyer_2026-11-30_smythstoys",
-      "chain": "Smyths Toys",
-      "title": "Smyths Toys Superkatalog",
+      "id": "flyer_2026-12-07_mediamarkt",
+      "chain": "MediaMarkt",
+      "title": "MediaMarkt Angebote",
       "region_code": "DE",
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-05",
-      "page_count": 36,
+      "valid_from": "2026-12-07",
+      "valid_until": "2026-12-12",
+      "page_count": 18,
       "viewer_url": null,
-      "cover_seed": "2026-11-30:Smyths Toys:8",
+      "cover_seed": "2026-12-07:MediaMarkt:6",
       "source": "simulated",
       "matches": [
         {
-          "page": 25,
-          "term": "Pokémon",
+          "page": 10,
+          "term": "Pokemon",
+          "offer_title": "Pokémon Elite Trainer Box",
+          "price": "11,95 €",
+          "method": "offer_api"
+        }
+      ]
+    },
+    {
+      "id": "flyer_2026-12-07_thalia",
+      "chain": "Thalia",
+      "title": "Thalia Aktionen",
+      "region_code": "DE",
+      "valid_from": "2026-12-07",
+      "valid_until": "2026-12-12",
+      "page_count": 12,
+      "viewer_url": null,
+      "cover_seed": "2026-12-07:Thalia:7",
+      "source": "simulated",
+      "matches": [
+        {
+          "page": 7,
+          "term": "Trading Cards",
           "offer_title": "Trading Cards Mini-Tin",
-          "price": "28,95 €",
+          "price": "6,95 €",
           "method": "offer_api"
         },
         {
-          "page": 29,
-          "term": "Pokemon",
-          "offer_title": "Pokémon Sammelalbum mit Promokarte",
+          "page": 8,
+          "term": "Sammelkarten",
+          "offer_title": "Pokémon Booster Display",
           "price": "3,99 €",
           "method": "offer_api"
         }
       ]
     },
     {
-      "id": "flyer_2026-11-30_gamestop",
+      "id": "flyer_2026-12-07_smythstoys",
+      "chain": "Smyths Toys",
+      "title": "Smyths Toys Superkatalog",
+      "region_code": "DE",
+      "valid_from": "2026-12-07",
+      "valid_until": "2026-12-12",
+      "page_count": 36,
+      "viewer_url": null,
+      "cover_seed": "2026-12-07:Smyths Toys:8",
+      "source": "simulated",
+      "matches": [
+        {
+          "page": 33,
+          "term": "Elite Trainer Box",
+          "offer_title": "Pokémon Booster Display",
+          "price": "17,49 €",
+          "method": "offer_api"
+        }
+      ]
+    },
+    {
+      "id": "flyer_2026-12-07_gamestop",
       "chain": "GameStop",
       "title": "GameStop Deals",
       "region_code": "DE",
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-05",
+      "valid_from": "2026-12-07",
+      "valid_until": "2026-12-12",
       "page_count": 10,
       "viewer_url": null,
-      "cover_seed": "2026-11-30:GameStop:9",
+      "cover_seed": "2026-12-07:GameStop:9",
       "source": "simulated",
       "matches": [
         {
-          "page": 7,
-          "term": "Karmesin & Purpur",
-          "offer_title": "Pokémon Tin-Box sortiert",
-          "price": "9,99 €",
-          "method": "offer_api"
-        },
-        {
           "page": 8,
-          "term": "Karmesin & Purpur",
+          "term": "Pokémon",
           "offer_title": "Trading Cards Mini-Tin",
-          "price": "45,99 €",
+          "price": "13,99 €",
           "method": "offer_api"
         }
       ]
     },
     {
-      "id": "flyer_2026-11-30_galeria",
+      "id": "flyer_2026-12-07_galeria",
       "chain": "Galeria",
       "title": "Galeria Wochen-Highlights",
       "region_code": "DE",
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-05",
+      "valid_from": "2026-12-07",
+      "valid_until": "2026-12-12",
       "page_count": 22,
       "viewer_url": null,
-      "cover_seed": "2026-11-30:Galeria:10",
+      "cover_seed": "2026-12-07:Galeria:10",
       "source": "simulated",
-      "matches": [
-        {
-          "page": 13,
-          "term": "Karmesin & Purpur",
-          "offer_title": "Pokémon Elite Trainer Box",
-          "price": "35,49 €",
-          "method": "offer_api"
-        },
-        {
-          "page": 20,
-          "term": "Sammelkarten",
-          "offer_title": "Pokémon Elite Trainer Box",
-          "price": "28,49 €",
-          "method": "offer_api"
-        }
-      ]
+      "matches": []
     },
     {
-      "id": "flyer_2026-11-30_netto",
+      "id": "flyer_2026-12-07_netto",
       "chain": "Netto",
       "title": "Netto Wochenangebote",
       "region_code": "DE",
-      "valid_from": "2026-11-30",
-      "valid_until": "2026-12-05",
+      "valid_from": "2026-12-07",
+      "valid_until": "2026-12-12",
       "page_count": 20,
       "viewer_url": null,
-      "cover_seed": "2026-11-30:Netto:11",
+      "cover_seed": "2026-12-07:Netto:11",
       "source": "simulated",
       "matches": []
     }
